@@ -1,0 +1,16 @@
+order_id,order_date,product_name,category,quantity,price,customer_name,total_amount
+2001,2024-11-01,Smart Watch,Electronics,2,249.99,Alex Thompson,499.98
+2002,2024-11-01,Wireless Earbuds,Electronics,3,89.99,Maria Garcia,269.97
+2003,2024-11-02,Portable Charger,Electronics,5,34.99,John Davis,174.95
+2004,2024-11-02,Phone Case,Electronics,4,19.99,Emma Wilson,79.96
+2005,2024-11-03,Bluetooth Speaker,Electronics,2,79.99,Michael Chen,159.98
+2006,2024-11-03,Laptop Bag,Accessories,3,45.99,Sophie Martinez,137.97
+2007,2024-11-04,Usb Flash Drive 64Gb,Electronics,10,15.99,Daniel Brown,159.9
+2008,2024-11-04,Screen Protector,Accessories,6,12.99,Olivia Taylor,77.94
+2009,2024-11-05,Wireless Charger,Electronics,4,29.99,James Anderson,119.96
+2010,2024-11-05,Tablet Stand,Accessories,2,24.99,Isabella Moore,49.98
+2011,2024-11-06,Gaming Mouse Pad,Gaming,3,18.99,William Johnson,56.97
+2012,2024-11-06,Led Strip Lights,Home,2,32.99,Ava White,65.98
+2013,2024-11-07,Smart Plug,Home,4,14.99,Ethan Harris,59.96
+2014,2024-11-07,Webcam Cover,Accessories,8,5.99,Mia Martin,47.92
+2015,2024-11-08,Cable Management Kit,Accessories,5,16.99,Noah Thompson,84.95

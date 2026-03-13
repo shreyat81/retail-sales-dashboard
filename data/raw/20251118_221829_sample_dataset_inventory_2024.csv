@@ -1,0 +1,31 @@
+product_id,product_name,category,sku,price,cost,stock_quantity,supplier,last_restocked
+PROD001,Laptop Pro 15,Electronics,LT-PRO-15-001,1299.99,899.99,45,TechSupply Inc,2024-02-15
+PROD002,Office Chair Deluxe,Furniture,CH-DLX-001,299.50,189.50,120,FurnishPro,2024-02-20
+PROD003,Wireless Mouse,Electronics,MS-WL-003,45.99,22.99,350,TechSupply Inc,2024-03-01
+PROD004,Standing Desk,Furniture,DK-STD-004,599.00,389.00,28,FurnishPro,2024-02-18
+PROD005,USB-C Cable,Electronics,CBL-USBC-005,12.99,5.99,500,CableWorld,2024-02-25
+PROD006,Notebook Set,Office Supplies,NB-SET-006,8.50,3.50,280,OfficeMax Supply,2024-02-28
+PROD007,Monitor 27inch,Electronics,MON-27-007,399.99,249.99,62,TechSupply Inc,2024-02-22
+PROD008,Printer Ink Cartridge,Office Supplies,INK-BLK-008,45.00,22.00,180,PrintSolutions,2024-03-02
+PROD009,Ergonomic Keyboard,Electronics,KB-ERG-009,89.99,49.99,95,TechSupply Inc,2024-02-19
+PROD010,Desk Lamp LED,Furniture,LMP-LED-010,34.99,18.99,140,LightingPlus,2024-02-24
+PROD011,Paper Shredder,Office Supplies,SHR-PS-011,125.50,75.50,55,OfficeMax Supply,2024-02-21
+PROD012,Webcam HD,Electronics,WEB-HD-012,79.99,45.99,88,TechSupply Inc,2024-02-26
+PROD013,File Cabinet,Furniture,CAB-FL-013,189.99,119.99,42,FurnishPro,2024-02-17
+PROD014,Stapler Heavy Duty,Office Supplies,STP-HD-014,15.99,7.99,220,OfficeMax Supply,2024-02-29
+PROD015,Laptop Bag,Electronics,BAG-LT-015,55.00,28.00,165,BagCraft,2024-02-23
+PROD016,Conference Table,Furniture,TBL-CNF-016,899.99,549.99,15,FurnishPro,2024-02-16
+PROD017,Whiteboard Markers,Office Supplies,MKR-WB-017,3.99,1.49,450,OfficeMax Supply,2024-03-03
+PROD018,External Hard Drive 2TB,Electronics,HDD-2TB-018,89.99,55.99,110,TechSupply Inc,2024-02-20
+PROD019,Bookshelf,Furniture,SHF-BK-019,149.99,89.99,38,FurnishPro,2024-02-27
+PROD020,Calculator Scientific,Office Supplies,CAL-SCI-020,25.99,12.99,195,OfficeMax Supply,2024-02-25
+PROD021,Headphones Wireless,Electronics,HP-WL-021,129.99,75.99,78,AudioTech,2024-02-22
+PROD022,Office Plant,Furniture,PLT-OFF-022,19.99,8.99,200,GreenSpace,2024-03-01
+PROD023,Sticky Notes Pack,Office Supplies,STK-PCK-023,5.99,2.49,380,OfficeMax Supply,2024-02-28
+PROD024,Tablet 10inch,Electronics,TAB-10-024,349.99,219.99,52,TechSupply Inc,2024-02-19
+PROD025,Desk Organizer,Furniture,ORG-DSK-025,22.99,11.99,155,FurnishPro,2024-02-24
+PROD026,Folders Manila,Office Supplies,FLD-MNL-026,1.99,0.79,600,OfficeMax Supply,2024-03-02
+PROD027,Smartphone Stand,Electronics,STD-PHN-027,18.99,9.49,245,TechSupply Inc,2024-02-21
+PROD028,Chair Mat,Furniture,MAT-CHR-028,45.99,25.99,98,FurnishPro,2024-02-26
+PROD029,Pen Set Premium,Office Supplies,PEN-PRM-029,12.99,5.99,265,OfficeMax Supply,2024-02-23
+PROD030,Laptop Stand,Electronics,STD-LT-030,39.99,22.99,132,TechSupply Inc,2024-02-29

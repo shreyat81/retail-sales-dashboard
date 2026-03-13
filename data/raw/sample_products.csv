@@ -1,0 +1,31 @@
+product_id,product_name,category,sku,price,cost,stock_quantity,supplier,last_restocked
+P001,Laptop,Electronics,SKU-LAPTOP-001,999.99,650.00,45,Tech Supplies Inc,2024-11-01
+P002,Wireless Mouse,Electronics,SKU-MOUSE-001,29.99,12.00,150,Tech Supplies Inc,2024-10-28
+P003,Mechanical Keyboard,Electronics,SKU-KEYB-001,89.99,45.00,80,Tech Supplies Inc,2024-11-05
+P004,27-inch Monitor,Electronics,SKU-MON-001,299.99,180.00,35,Tech Supplies Inc,2024-10-25
+P005,USB-C Hub,Electronics,SKU-HUB-001,49.99,22.00,120,Tech Supplies Inc,2024-11-08
+P006,Webcam HD,Electronics,SKU-CAM-001,79.99,38.00,65,Tech Supplies Inc,2024-11-03
+P007,Laptop Stand,Electronics,SKU-STAND-001,39.99,18.00,90,Tech Supplies Inc,2024-10-30
+P008,Wireless Headphones,Electronics,SKU-HEAD-001,129.99,65.00,55,Tech Supplies Inc,2024-11-06
+P009,External SSD 1TB,Electronics,SKU-SSD-001,119.99,70.00,40,Tech Supplies Inc,2024-11-02
+P010,HDMI Cable,Electronics,SKU-CABLE-001,14.99,4.00,200,Tech Supplies Inc,2024-10-20
+P011,Office Chair Executive,Furniture,SKU-CHAIR-001,249.99,120.00,28,Office Furnishings Co,2024-10-18
+P012,Standing Desk,Furniture,SKU-DESK-001,399.99,210.00,15,Office Furnishings Co,2024-10-22
+P013,File Cabinet,Furniture,SKU-CABINET-001,179.99,95.00,22,Office Furnishings Co,2024-11-01
+P014,Bookshelf 5-Tier,Furniture,SKU-SHELF-001,129.99,68.00,30,Office Furnishings Co,2024-10-27
+P015,Desk Lamp LED,Furniture,SKU-LAMP-001,45.00,22.00,75,Office Furnishings Co,2024-11-04
+P016,Conference Table,Furniture,SKU-TABLE-001,899.99,480.00,8,Office Furnishings Co,2024-10-15
+P017,Ergonomic Chair,Furniture,SKU-CHAIR-002,199.99,105.00,35,Office Furnishings Co,2024-10-29
+P018,Desk Organizer,Furniture,SKU-ORG-001,24.99,10.00,100,Office Furnishings Co,2024-11-07
+P019,Whiteboard Large,Office Supplies,SKU-BOARD-001,89.99,45.00,25,Supply Depot,2024-10-26
+P020,Notebooks Pack,Office Supplies,SKU-NOTE-001,12.99,5.00,180,Supply Depot,2024-11-05
+P021,Pen Set Premium,Office Supplies,SKU-PEN-001,19.99,8.00,150,Supply Depot,2024-10-31
+P022,Sticky Notes Assorted,Office Supplies,SKU-STICKY-001,8.99,3.00,220,Supply Depot,2024-11-02
+P023,Paper A4 Ream,Office Supplies,SKU-PAPER-001,6.99,2.50,300,Supply Depot,2024-10-24
+P024,Stapler Heavy Duty,Office Supplies,SKU-STAPLER-001,15.99,6.00,95,Supply Depot,2024-11-06
+P025,Scissors Professional,Office Supplies,SKU-SCISSORS-001,11.99,4.50,110,Supply Depot,2024-10-28
+P026,Tape Dispenser,Office Supplies,SKU-TAPE-001,9.99,3.50,130,Supply Depot,2024-11-03
+P027,File Folders Set,Office Supplies,SKU-FOLDER-001,14.99,6.00,140,Supply Depot,2024-10-30
+P028,Marker Set,Office Supplies,SKU-MARKER-001,16.99,7.00,100,Supply Depot,2024-11-01
+P029,Clipboard A4,Office Supplies,SKU-CLIP-001,7.99,3.00,160,Supply Depot,2024-11-04
+P030,Calculator Desktop,Office Supplies,SKU-CALC-001,22.99,10.00,70,Supply Depot,2024-10-25

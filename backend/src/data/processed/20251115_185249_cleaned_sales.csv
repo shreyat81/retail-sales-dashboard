@@ -1,0 +1,41 @@
+order_id,order_date,product_name,category,quantity,price,customer_name,total_amount
+1001,2024-01-15,Laptop,Electronics,1,999.99,John Smith,999.99
+1002,2024-01-15,Office Chair,Furniture,2,149.5,Sarah Johnson,299.0
+1003,2024-01-16,Wireless Mouse,Electronics,3,29.99,Michael Brown,89.97
+1004,2024-01-16,Desk Lamp,Furniture,1,45.0,Emily Davis,45.0
+1005,2024-01-17,Usb Cable,Electronics,5,12.99,David Wilson,64.95
+1006,2024-01-17,Notebook,Office Supplies,10,3.5,Lisa Anderson,35.0
+1007,2024-01-18,Monitor,Electronics,1,299.99,Robert Taylor,299.99
+1008,2024-01-18,Printer,Electronics,1,199.99,Jennifer Martinez,199.99
+1009,2024-01-19,Standing Desk,Furniture,1,499.99,William Garcia,499.99
+1010,2024-01-19,Pen Set,Office Supplies,20,1.99,Mary Rodriguez,39.8
+1011,2024-01-20,Keyboard,Electronics,2,79.99,James Lee,159.98
+1012,2024-01-20,File Cabinet,Furniture,1,179.99,Patricia White,179.99
+1013,2024-01-21,Headphones,Electronics,1,149.99,Christopher Harris,149.99
+1014,2024-01-21,Paper,Office Supplies,5,8.99,Barbara Clark,44.95
+1015,2024-01-22,Webcam,Electronics,1,89.99,Daniel Lewis,89.99
+1016,2024-01-22,Bookshelf,Furniture,1,129.99,Nancy Walker,129.99
+1017,2024-01-23,External Ssd,Electronics,1,119.99,Matthew Hall,119.99
+1018,2024-01-23,Stapler,Office Supplies,3,9.99,Linda Allen,29.97
+1019,2024-01-24,Smart Speaker,Electronics,2,79.99,Joseph Young,159.98
+1020,2024-01-24,Desk Organizer,Office Supplies,4,15.99,Karen King,63.96
+1021,2024-01-25,Tablet,Electronics,1,349.99,Charles Wright,349.99
+1022,2024-01-25,Whiteboard,Office Supplies,1,59.99,Susan Lopez,59.99
+1023,2024-01-26,Gaming Mouse,Electronics,1,69.99,Thomas Hill,69.99
+1024,2024-01-26,Conference Table,Furniture,1,899.99,Jessica Scott,899.99
+1025,2024-01-27,Cable Organizer,Electronics,6,7.99,Ryan Green,47.94
+1026,2024-01-27,Sticky Notes,Office Supplies,15,2.49,Dorothy Adams,37.35
+1027,2024-01-28,Router,Electronics,1,129.99,Mark Baker,129.99
+1028,2024-01-28,Executive Chair,Furniture,1,399.99,Sandra Nelson,399.99
+1029,2024-01-29,Portable Charger,Electronics,3,34.99,Steven Carter,104.97
+1030,2024-01-29,Clipboard,Office Supplies,8,4.99,Ashley Mitchell,39.92
+1031,2024-01-30,Smart Watch,Electronics,1,249.99,Kevin Perez,249.99
+1032,2024-01-30,Filing Trays,Office Supplies,2,12.99,Donna Roberts,25.98
+1033,2024-01-31,Microphone,Electronics,1,99.99,Brian Turner,99.99
+1034,2024-01-31,Desk Mat,Office Supplies,1,24.99,Michelle Phillips,24.99
+1035,2024-02-01,Laptop Stand,Electronics,2,49.99,George Campbell,99.98
+1036,2024-02-01,Wall Clock,Office Supplies,1,29.99,Carol Parker,29.99
+1037,2024-02-02,Usb Hub,Electronics,3,24.99,Edward Evans,74.97
+1038,2024-02-02,Calendar,Office Supplies,5,9.99,Betty Edwards,49.95
+1039,2024-02-03,Docking Station,Electronics,1,179.99,Ronald Collins,179.99
+1040,2024-02-03,Lounge Chair,Furniture,2,249.99,Helen Stewart,499.98

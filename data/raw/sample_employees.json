@@ -1,0 +1,112 @@
+[
+  {
+    "employee_id": "E101",
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "alice.johnson@company.com",
+    "department": "Product",
+    "position": "Product Manager",
+    "salary": 95000,
+    "hire_date": "2020-01-15",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E102",
+    "first_name": "Bob",
+    "last_name": "Williams",
+    "email": "bob.williams@company.com",
+    "department": "Engineering",
+    "position": "Software Engineer",
+    "salary": 92000,
+    "hire_date": "2021-03-20",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E103",
+    "first_name": "Carol",
+    "last_name": "Davis",
+    "email": "carol.davis@company.com",
+    "department": "Design",
+    "position": "UX Designer",
+    "salary": 82000,
+    "hire_date": "2021-06-10",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E104",
+    "first_name": "David",
+    "last_name": "Miller",
+    "email": "david.miller@company.com",
+    "department": "Sales",
+    "position": "Sales Director",
+    "salary": 110000,
+    "hire_date": "2019-08-05",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E105",
+    "first_name": "Eva",
+    "last_name": "Wilson",
+    "email": "eva.wilson@company.com",
+    "department": "Marketing",
+    "position": "Digital Marketing Specialist",
+    "salary": 68000,
+    "hire_date": "2022-02-14",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E106",
+    "first_name": "Frank",
+    "last_name": "Moore",
+    "email": "frank.moore@company.com",
+    "department": "Engineering",
+    "position": "Senior Engineer",
+    "salary": 105000,
+    "hire_date": "2018-11-22",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E107",
+    "first_name": "Grace",
+    "last_name": "Taylor",
+    "email": "grace.taylor@company.com",
+    "department": "HR",
+    "position": "HR Director",
+    "salary": 98000,
+    "hire_date": "2019-04-18",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E108",
+    "first_name": "Henry",
+    "last_name": "Anderson",
+    "email": "henry.anderson@company.com",
+    "department": "Finance",
+    "position": "Finance Manager",
+    "salary": 92000,
+    "hire_date": "2020-07-30",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E109",
+    "first_name": "Iris",
+    "last_name": "Thomas",
+    "email": "iris.thomas@company.com",
+    "department": "Product",
+    "position": "Product Designer",
+    "salary": 85000,
+    "hire_date": "2021-09-12",
+    "status": "Active"
+  },
+  {
+    "employee_id": "E110",
+    "first_name": "Jack",
+    "last_name": "Jackson",
+    "email": "jack.jackson@company.com",
+    "department": "Engineering",
+    "position": "DevOps Specialist",
+    "salary": 88000,
+    "hire_date": "2020-12-01",
+    "status": "Active"
+  }
+]

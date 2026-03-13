@@ -1,0 +1,31 @@
+employee_id,first_name,last_name,email,department,position,salary,hire_date,status
+EMP001,John,Smith,john.smith@company.com,Engineering,Senior Developer,95000,2020-03-15,Active
+EMP002,Sarah,Johnson,sarah.johnson@company.com,Marketing,Marketing Manager,85000,2019-06-01,Active
+EMP003,Michael,Brown,michael.brown@company.com,Sales,Sales Representative,65000,2021-01-10,Active
+EMP004,Emily,Davis,emily.davis@company.com,HR,HR Specialist,70000,2020-08-22,Active
+EMP005,David,Wilson,david.wilson@company.com,Engineering,Junior Developer,62000,2022-02-14,Active
+EMP006,Lisa,Martinez,lisa.martinez@company.com,Finance,Financial Analyst,78000,2019-11-05,Active
+EMP007,Robert,Garcia,robert.garcia@company.com,Operations,Operations Manager,90000,2018-04-18,Active
+EMP008,Jennifer,Lee,jennifer.lee@company.com,Engineering,Senior Developer,98000,2019-09-30,Active
+EMP009,James,Taylor,james.taylor@company.com,Sales,Sales Manager,95000,2020-07-12,Active
+EMP010,Mary,Anderson,mary.anderson@company.com,Marketing,Content Writer,58000,2021-05-20,Active
+EMP011,William,Thomas,william.thomas@company.com,Engineering,DevOps Engineer,88000,2020-12-01,Active
+EMP012,Patricia,Moore,patricia.moore@company.com,HR,HR Manager,92000,2018-02-28,Active
+EMP013,Richard,Jackson,richard.jackson@company.com,Finance,Senior Accountant,82000,2019-10-15,Active
+EMP014,Barbara,White,barbara.white@company.com,Operations,Logistics Coordinator,63000,2021-03-08,Active
+EMP015,Joseph,Harris,joseph.harris@company.com,Engineering,Full Stack Developer,85000,2020-06-25,Active
+EMP016,Susan,Martin,susan.martin@company.com,Sales,Account Executive,72000,2021-08-14,Active
+EMP017,Charles,Thompson,charles.thompson@company.com,Marketing,Social Media Manager,68000,2022-01-05,Active
+EMP018,Jessica,Garcia,jessica.garcia@company.com,Engineering,QA Engineer,75000,2020-11-20,Active
+EMP019,Karen,Martinez,karen.martinez@company.com,Finance,Budget Analyst,71000,2021-04-12,Active
+EMP020,Thomas,Robinson,thomas.robinson@company.com,Operations,Supply Chain Manager,87000,2019-07-30,Active
+EMP021,Nancy,Clark,nancy.clark@company.com,HR,Recruiter,64000,2022-03-18,Active
+EMP022,Daniel,Rodriguez,daniel.rodriguez@company.com,Engineering,Backend Developer,82000,2020-09-05,Active
+EMP023,Margaret,Lewis,margaret.lewis@company.com,Sales,Business Development,79000,2021-02-22,Active
+EMP024,Matthew,Walker,matthew.walker@company.com,Marketing,Brand Manager,86000,2019-12-10,Active
+EMP025,Dorothy,Hall,dorothy.hall@company.com,Engineering,Frontend Developer,80000,2020-05-17,Active
+EMP026,Anthony,Allen,anthony.allen@company.com,Finance,Tax Specialist,76000,2021-07-08,Active
+EMP027,Mark,Young,mark.young@company.com,Operations,Warehouse Manager,69000,2020-10-25,Active
+EMP028,Donna,Hernandez,donna.hernandez@company.com,HR,Training Coordinator,67000,2021-11-30,Active
+EMP029,Paul,King,paul.king@company.com,Engineering,Data Scientist,96000,2019-08-14,Active
+EMP030,Michelle,Wright,michelle.wright@company.com,Sales,Regional Sales Manager,93000,2018-05-22,Active

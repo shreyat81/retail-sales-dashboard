@@ -1,0 +1,41 @@
+product_name,category,total_quantity,total_revenue,order_count
+Bookshelf,Furniture,1,129.99,1
+Cable Organizer,Electronics,6,47.94,1
+Calendar,Office Supplies,5,49.95,1
+Clipboard,Office Supplies,8,39.92,1
+Conference Table,Furniture,1,899.99,1
+Desk Lamp,Furniture,1,45.0,1
+Desk Mat,Office Supplies,1,24.99,1
+Desk Organizer,Office Supplies,4,63.96,1
+Docking Station,Electronics,1,179.99,1
+Executive Chair,Furniture,1,399.99,1
+External Ssd,Electronics,1,119.99,1
+File Cabinet,Furniture,1,179.99,1
+Filing Trays,Office Supplies,2,25.98,1
+Gaming Mouse,Electronics,1,69.99,1
+Headphones,Electronics,1,149.99,1
+Keyboard,Electronics,2,159.98,1
+Laptop,Electronics,1,999.99,1
+Laptop Stand,Electronics,2,99.98,1
+Lounge Chair,Furniture,2,499.98,1
+Microphone,Electronics,1,99.99,1
+Monitor,Electronics,1,299.99,1
+Notebook,Office Supplies,10,35.0,1
+Office Chair,Furniture,2,299.0,1
+Paper,Office Supplies,5,44.95,1
+Pen Set,Office Supplies,20,39.8,1
+Portable Charger,Electronics,3,104.97,1
+Printer,Electronics,1,199.99,1
+Router,Electronics,1,129.99,1
+Smart Speaker,Electronics,2,159.98,1
+Smart Watch,Electronics,1,249.99,1
+Standing Desk,Furniture,1,499.99,1
+Stapler,Office Supplies,3,29.97,1
+Sticky Notes,Office Supplies,15,37.35,1
+Tablet,Electronics,1,349.99,1
+Usb Cable,Electronics,5,64.95,1
+Usb Hub,Electronics,3,74.97,1
+Wall Clock,Office Supplies,1,29.99,1
+Webcam,Electronics,1,89.99,1
+Whiteboard,Office Supplies,1,59.99,1
+Wireless Mouse,Electronics,3,89.97,1

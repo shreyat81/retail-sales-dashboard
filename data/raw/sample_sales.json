@@ -1,0 +1,139 @@
+{
+  "data": [
+    {
+      "order_id": "2001",
+      "order_date": "2024-11-01",
+      "product_name": "Smart Watch",
+      "category": "Electronics",
+      "quantity": 2,
+      "price": 249.99,
+      "customer_name": "Alex Thompson"
+    },
+    {
+      "order_id": "2002",
+      "order_date": "2024-11-01",
+      "product_name": "Wireless Earbuds",
+      "category": "Electronics",
+      "quantity": 3,
+      "price": 89.99,
+      "customer_name": "Maria Garcia"
+    },
+    {
+      "order_id": "2003",
+      "order_date": "2024-11-02",
+      "product_name": "Portable Charger",
+      "category": "Electronics",
+      "quantity": 5,
+      "price": 34.99,
+      "customer_name": "John Davis"
+    },
+    {
+      "order_id": "2004",
+      "order_date": "2024-11-02",
+      "product_name": "Phone Case",
+      "category": "Electronics",
+      "quantity": 4,
+      "price": 19.99,
+      "customer_name": "Emma Wilson"
+    },
+    {
+      "order_id": "2005",
+      "order_date": "2024-11-03",
+      "product_name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "quantity": 2,
+      "price": 79.99,
+      "customer_name": "Michael Chen"
+    },
+    {
+      "order_id": "2006",
+      "order_date": "2024-11-03",
+      "product_name": "Laptop Bag",
+      "category": "Accessories",
+      "quantity": 3,
+      "price": 45.99,
+      "customer_name": "Sophie Martinez"
+    },
+    {
+      "order_id": "2007",
+      "order_date": "2024-11-04",
+      "product_name": "USB Flash Drive 64GB",
+      "category": "Electronics",
+      "quantity": 10,
+      "price": 15.99,
+      "customer_name": "Daniel Brown"
+    },
+    {
+      "order_id": "2008",
+      "order_date": "2024-11-04",
+      "product_name": "Screen Protector",
+      "category": "Accessories",
+      "quantity": 6,
+      "price": 12.99,
+      "customer_name": "Olivia Taylor"
+    },
+    {
+      "order_id": "2009",
+      "order_date": "2024-11-05",
+      "product_name": "Wireless Charger",
+      "category": "Electronics",
+      "quantity": 4,
+      "price": 29.99,
+      "customer_name": "James Anderson"
+    },
+    {
+      "order_id": "2010",
+      "order_date": "2024-11-05",
+      "product_name": "Tablet Stand",
+      "category": "Accessories",
+      "quantity": 2,
+      "price": 24.99,
+      "customer_name": "Isabella Moore"
+    },
+    {
+      "order_id": "2011",
+      "order_date": "2024-11-06",
+      "product_name": "Gaming Mouse Pad",
+      "category": "Gaming",
+      "quantity": 3,
+      "price": 18.99,
+      "customer_name": "William Johnson"
+    },
+    {
+      "order_id": "2012",
+      "order_date": "2024-11-06",
+      "product_name": "LED Strip Lights",
+      "category": "Home",
+      "quantity": 2,
+      "price": 32.99,
+      "customer_name": "Ava White"
+    },
+    {
+      "order_id": "2013",
+      "order_date": "2024-11-07",
+      "product_name": "Smart Plug",
+      "category": "Home",
+      "quantity": 4,
+      "price": 14.99,
+      "customer_name": "Ethan Harris"
+    },
+    {
+      "order_id": "2014",
+      "order_date": "2024-11-07",
+      "product_name": "Webcam Cover",
+      "category": "Accessories",
+      "quantity": 8,
+      "price": 5.99,
+      "customer_name": "Mia Martin"
+    },
+    {
+      "order_id": "2015",
+      "order_date": "2024-11-08",
+      "product_name": "Cable Management Kit",
+      "category": "Accessories",
+      "quantity": 5,
+      "price": 16.99,
+      "customer_name": "Noah Thompson"
+    }
+  ]
+}

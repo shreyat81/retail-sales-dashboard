@@ -1,0 +1,51 @@
+order_id,order_date,product_name,category,quantity,price,customer_name
+ORD001,2024-01-15,Laptop Pro 15,Electronics,2,1299.99,Sarah Johnson
+ORD002,2024-01-16,Office Chair Deluxe,Furniture,5,299.50,Michael Chen
+ORD003,2024-01-16,Wireless Mouse,Electronics,10,45.99,Emily Davis
+ORD004,2024-01-17,Standing Desk,Furniture,3,599.00,David Wilson
+ORD005,2024-01-18,USB-C Cable,Electronics,25,12.99,Lisa Anderson
+ORD006,2024-01-19,Notebook Set,Office Supplies,15,8.50,Robert Taylor
+ORD007,2024-01-20,Monitor 27inch,Electronics,4,399.99,Jennifer Martinez
+ORD008,2024-01-21,Printer Ink Cartridge,Office Supplies,20,45.00,James Brown
+ORD009,2024-01-22,Ergonomic Keyboard,Electronics,8,89.99,Mary Garcia
+ORD010,2024-01-23,Desk Lamp LED,Furniture,12,34.99,William Rodriguez
+ORD011,2024-01-24,Paper Shredder,Office Supplies,6,125.50,Patricia Wilson
+ORD012,2024-01-25,Webcam HD,Electronics,7,79.99,John Moore
+ORD013,2024-01-26,File Cabinet,Furniture,4,189.99,Barbara Taylor
+ORD014,2024-01-27,Stapler Heavy Duty,Office Supplies,30,15.99,Richard Anderson
+ORD015,2024-01-28,Laptop Bag,Electronics,18,55.00,Susan Thomas
+ORD016,2024-01-29,Conference Table,Furniture,2,899.99,Joseph Jackson
+ORD017,2024-01-30,Whiteboard Markers,Office Supplies,40,3.99,Jessica White
+ORD018,2024-01-31,External Hard Drive 2TB,Electronics,10,89.99,Charles Harris
+ORD019,2024-02-01,Bookshelf,Furniture,8,149.99,Karen Martin
+ORD020,2024-02-02,Calculator Scientific,Office Supplies,12,25.99,Thomas Thompson
+ORD021,2024-02-03,Headphones Wireless,Electronics,15,129.99,Nancy Garcia
+ORD022,2024-02-04,Office Plant,Furniture,20,19.99,Daniel Martinez
+ORD023,2024-02-05,Sticky Notes Pack,Office Supplies,50,5.99,Margaret Robinson
+ORD024,2024-02-06,Tablet 10inch,Electronics,6,349.99,Matthew Clark
+ORD025,2024-02-07,Desk Organizer,Furniture,25,22.99,Dorothy Rodriguez
+ORD026,2024-02-08,Folders Manila,Office Supplies,60,1.99,Anthony Lewis
+ORD027,2024-02-09,Smartphone Stand,Electronics,35,18.99,Lisa Lee
+ORD028,2024-02-10,Chair Mat,Furniture,14,45.99,Mark Walker
+ORD029,2024-02-11,Pen Set Premium,Office Supplies,28,12.99,Donna Hall
+ORD030,2024-02-12,Laptop Stand,Electronics,22,39.99,Paul Allen
+ORD031,2024-02-13,Storage Cabinet,Furniture,5,279.99,Michelle Young
+ORD032,2024-02-14,Highlighter Set,Office Supplies,45,7.99,Steven Hernandez
+ORD033,2024-02-15,Power Bank 20000mAh,Electronics,16,49.99,Laura King
+ORD034,2024-02-16,Coffee Table,Furniture,7,199.99,Kevin Wright
+ORD035,2024-02-17,Binder Clips,Office Supplies,80,4.99,Sarah Lopez
+ORD036,2024-02-18,USB Flash Drive 64GB,Electronics,30,19.99,Jason Hill
+ORD037,2024-02-19,Lounge Chair,Furniture,3,449.99,Emily Scott
+ORD038,2024-02-20,Tape Dispenser,Office Supplies,35,8.99,Brian Green
+ORD039,2024-02-21,Bluetooth Speaker,Electronics,12,79.99,Amanda Adams
+ORD040,2024-02-22,Side Table,Furniture,10,89.99,Andrew Baker
+ORD041,2024-02-23,Paper Clips Box,Office Supplies,55,3.49,Melissa Gonzalez
+ORD042,2024-02-24,Smart Watch,Electronics,9,249.99,Joshua Nelson
+ORD043,2024-02-25,Desk Drawer,Furniture,11,119.99,Deborah Carter
+ORD044,2024-02-26,Envelope Pack,Office Supplies,40,6.99,Kenneth Mitchell
+ORD045,2024-02-27,Gaming Mouse,Electronics,14,69.99,Carol Perez
+ORD046,2024-02-28,Ottoman,Furniture,6,129.99,George Roberts
+ORD047,2024-02-29,Label Maker,Office Supplies,18,45.99,Cynthia Turner
+ORD048,2024-03-01,Wireless Charger,Electronics,20,34.99,Edward Phillips
+ORD049,2024-03-02,Wall Clock,Furniture,15,29.99,Helen Campbell
+ORD050,2024-03-03,Rubber Bands,Office Supplies,70,2.99,Ronald Parker

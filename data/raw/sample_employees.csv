@@ -1,0 +1,31 @@
+employee_id,first_name,last_name,email,department,position,salary,hire_date,status
+E001,John,Smith,john.smith@company.com,Engineering,Senior Developer,95000,2020-03-15,Active
+E002,Sarah,Johnson,sarah.j@company.com,Marketing,Marketing Manager,85000,2019-07-22,Active
+E003,Michael,Brown,m.brown@company.com,Engineering,Junior Developer,65000,2022-01-10,Active
+E004,Emily,Davis,emily.davis@company.com,Sales,Sales Representative,55000,2021-05-18,Active
+E005,David,Wilson,d.wilson@company.com,HR,HR Manager,78000,2018-11-30,Active
+E006,Lisa,Anderson,lisa.a@company.com,Finance,Accountant,72000,2020-09-14,Active
+E007,Robert,Taylor,robert.t@company.com,Engineering,Lead Developer,105000,2017-04-05,Active
+E008,Jennifer,Martinez,jennifer.m@company.com,Marketing,Content Specialist,58000,2021-08-25,Active
+E009,William,Garcia,w.garcia@company.com,Sales,Sales Manager,88000,2019-02-11,Active
+E010,Mary,Rodriguez,mary.r@company.com,Engineering,DevOps Engineer,82000,2020-06-20,Active
+E011,James,Lee,james.lee@company.com,Finance,Financial Analyst,69000,2021-03-08,Active
+E012,Patricia,White,patricia.w@company.com,HR,Recruiter,62000,2022-04-12,Active
+E013,Christopher,Harris,c.harris@company.com,Engineering,QA Engineer,70000,2020-10-30,Active
+E014,Barbara,Clark,barbara.c@company.com,Marketing,Social Media Manager,64000,2021-07-19,Active
+E015,Daniel,Lewis,daniel.l@company.com,Sales,Account Executive,72000,2020-12-05,Active
+E016,Nancy,Walker,nancy.w@company.com,Engineering,Backend Developer,88000,2019-09-17,Active
+E017,Matthew,Hall,matthew.h@company.com,Finance,Senior Accountant,79000,2018-06-28,Active
+E018,Linda,Allen,linda.a@company.com,HR,HR Specialist,59000,2022-02-14,Active
+E019,Joseph,Young,joseph.y@company.com,Engineering,Frontend Developer,76000,2021-01-22,Active
+E020,Karen,King,karen.k@company.com,Marketing,Brand Manager,81000,2019-12-09,Active
+E021,Charles,Wright,charles.w@company.com,Sales,Senior Sales Rep,68000,2020-08-03,Active
+E022,Susan,Lopez,susan.l@company.com,Engineering,Data Engineer,92000,2018-10-16,Active
+E023,Thomas,Hill,thomas.h@company.com,Finance,Budget Analyst,71000,2021-06-07,Active
+E024,Jessica,Scott,jessica.s@company.com,HR,Benefits Coordinator,57000,2022-03-21,Active
+E025,Ryan,Green,ryan.g@company.com,Engineering,Solutions Architect,98000,2017-08-29,Active
+E026,Dorothy,Adams,dorothy.a@company.com,Marketing,Marketing Analyst,66000,2021-11-11,Active
+E027,Mark,Baker,mark.b@company.com,Sales,Territory Manager,75000,2020-04-27,Active
+E028,Sandra,Nelson,sandra.n@company.com,Engineering,Mobile Developer,84000,2019-05-13,Active
+E029,Steven,Carter,steven.c@company.com,Finance,Tax Specialist,73000,2020-07-08,Active
+E030,Ashley,Mitchell,ashley.m@company.com,HR,Training Coordinator,60000,2021-09-30,Active
